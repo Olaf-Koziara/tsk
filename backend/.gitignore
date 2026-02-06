@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+*.log
+*.sqlite
+*.db
+*.db-journal
+prisma/*.db
+prisma/*.db-journal
